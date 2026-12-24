@@ -1,8 +1,7 @@
 # data-simulator-analytics
 
-> **Paused (November 2026).** The AWS resources are torn down to save cost, so the models
-> don't run and the dashboard shows its last data (24 November 2026); the code,
-> infrastructure and CI are all here. [Resuming](#resuming) brings it back.
+> **Moved to [demo-elt-analytics](https://github.com/amcaughan-personal/demo-elt-analytics/tree/main/analytics),**
+> as the analytics half of one repository, with its full history. This one is archived.
 
 Turns the raw payments data that
 [data-simulator-elt](https://github.com/amcaughan-personal/data-simulator-elt) lands in S3 into
